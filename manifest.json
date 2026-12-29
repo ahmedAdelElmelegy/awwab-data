@@ -1,0 +1,233 @@
+{
+  "release": "v1",
+  "packs": [
+    {
+      "name": "mushaf_01.tar.xz",
+      "size": 1789492,
+      "unpacked": 5454104,
+      "sha256": "b5483d8859f3d0c42e74a797ae59ebb2c33fcdf36087b78d1b060d7aefeef8bf"
+    },
+    {
+      "name": "mushaf_02.tar.xz",
+      "size": 1883760,
+      "unpacked": 5596340,
+      "sha256": "d29af1cc5644eeae5f5a8e21972cf4b08d5ea8de6a8f8979f53ee798ca24b740"
+    },
+    {
+      "name": "mushaf_03.tar.xz",
+      "size": 1717796,
+      "unpacked": 5508860,
+      "sha256": "901ea1cd6dd6a6269d75acca886fe0d05931c05d192f61e455da2ff6f1f593ef"
+    },
+    {
+      "name": "mushaf_04.tar.xz",
+      "size": 1656316,
+      "unpacked": 5245804,
+      "sha256": "710432eecea3c743a3b5ff09cea1197178a728cf43481dced2233f6a3136f408"
+    },
+    {
+      "name": "mushaf_05.tar.xz",
+      "size": 1686072,
+      "unpacked": 5350836,
+      "sha256": "4945e32e65e86c9441ec7491bcee663730db77510f11da320f9c543a6ccdf4b7"
+    },
+    {
+      "name": "mushaf_06.tar.xz",
+      "size": 1631688,
+      "unpacked": 5177112,
+      "sha256": "b16a758f9ecaa42404e6eae9013d069d2d94283f7c5023a2760d007063e524c2"
+    },
+    {
+      "name": "mushaf_07.tar.xz",
+      "size": 1799864,
+      "unpacked": 5886628,
+      "sha256": "16ed7b3e8123b57ce66b80db066b4bb81e8e712c6c7c229f4f9f51a804092ff6"
+    },
+    {
+      "name": "mushaf_08.tar.xz",
+      "size": 1846396,
+      "unpacked": 5517692,
+      "sha256": "07cf789beff9f52a80a74d78148713dac70382da6d084809ee4836c5a6891e7b"
+    },
+    {
+      "name": "mushaf_09.tar.xz",
+      "size": 1676432,
+      "unpacked": 5501176,
+      "sha256": "e5857c06b8e75687cfeb3562ef4433a40c00bbf1f6056879b4016c22b3046523"
+    },
+    {
+      "name": "mushaf_10.tar.xz",
+      "size": 1582772,
+      "unpacked": 4915060,
+      "sha256": "5c7544db38051b22dfc87455842bd7c73c624af1dd7072c273ef4744987499a2"
+    },
+    {
+      "name": "mushaf_11.tar.xz",
+      "size": 1764096,
+      "unpacked": 5636312,
+      "sha256": "b6a58e51e7f4f749bc0a56cb96f3ff681e3276f4cd1e8aa7fed13aff0bd409dc"
+    },
+    {
+      "name": "mushaf_12.tar.xz",
+      "size": 1704324,
+      "unpacked": 5575748,
+      "sha256": "0df174a4d8a27587ec5e30f6dd7a758f4f8dd2b836a23c1251f64bcbdbf94edd"
+    },
+    {
+      "name": "mushaf_13.tar.xz",
+      "size": 1743988,
+      "unpacked": 5305232,
+      "sha256": "e70d81837b8b4e6d492b6673e48391d048b542f36d0ccf4cc7e0c268c85ef6a9"
+    },
+    {
+      "name": "mushaf_14.tar.xz",
+      "size": 1637716,
+      "unpacked": 5396248,
+      "sha256": "7c1420a50a518b77e02b1d2f020767767e705fdaafcc85e5d2be1d38b2e9465a"
+    },
+    {
+      "name": "mushaf_15.tar.xz",
+      "size": 1673036,
+      "unpacked": 5505708,
+      "sha256": "4d90d2cbd468c61553722519ef96b0dc09a19cda432e0fa2fdef12b05d0699e3"
+    },
+    {
+      "name": "mushaf_16.tar.xz",
+      "size": 1650584,
+      "unpacked": 5571928,
+      "sha256": "7a158ffdbcf9e7e6f64cd28d423960e494c30c2445ee8f268a7db59eb826a266"
+    },
+    {
+      "name": "mushaf_17.tar.xz",
+      "size": 1555568,
+      "unpacked": 5188416,
+      "sha256": "95005485aacdcea7473615273fc15fd8e56b43db9c6b9b410d124fd67b38e0f9"
+    },
+    {
+      "name": "mushaf_18.tar.xz",
+      "size": 1653688,
+      "unpacked": 5547468,
+      "sha256": "b7dda33613238ad17dd863b17a9c6d1fe29a00acdbf6af9fffbdbd979b5863b2"
+    },
+    {
+      "name": "mushaf_19.tar.xz",
+      "size": 1702848,
+      "unpacked": 5862064,
+      "sha256": "74cfd10ea2b807b52dc7496b9a8db4ea9b15f5a34badc0ef86fe114572201660"
+    },
+    {
+      "name": "mushaf_20.tar.xz",
+      "size": 1624772,
+      "unpacked": 5337376,
+      "sha256": "5bcb0e393656c0e89bccb23d6fe3f3c70be1b178cce7ec277c3d0e29773a8d2b"
+    },
+    {
+      "name": "mushaf_21.tar.xz",
+      "size": 1591120,
+      "unpacked": 5345108,
+      "sha256": "788207283129b97abfaaef476b850319f2c518199c2600b43f9c4aea7b2c3aba"
+    },
+    {
+      "name": "mushaf_22.tar.xz",
+      "size": 1668784,
+      "unpacked": 5380400,
+      "sha256": "c5a67bff952e05875bc7c53bcee35e37384273d50d284f52cce646266f7582c1"
+    },
+    {
+      "name": "mushaf_23.tar.xz",
+      "size": 1733392,
+      "unpacked": 6291316,
+      "sha256": "3692ee0db312a3ebb3bfc99a479d627e28e6b60501f365d38eafbdcff15eb602"
+    },
+    {
+      "name": "mushaf_24.tar.xz",
+      "size": 1613524,
+      "unpacked": 5403472,
+      "sha256": "f25966f6b935b17f9f4811f31f922ef488226bd3b410bb71c06b21612e10f904"
+    },
+    {
+      "name": "mushaf_25.tar.xz",
+      "size": 1650832,
+      "unpacked": 5823252,
+      "sha256": "ccd5e800ed373ebe4ea3319bf28a4cbcb463648249ab49132c886856ad0e042f"
+    },
+    {
+      "name": "mushaf_26.tar.xz",
+      "size": 1668504,
+      "unpacked": 5634856,
+      "sha256": "bfa74a5b405179316afbb30024929f6e7ca6fb340c19cba18f2e2bc053005064"
+    },
+    {
+      "name": "mushaf_27.tar.xz",
+      "size": 1695296,
+      "unpacked": 6331972,
+      "sha256": "635ec32c2ae60eb0f13c3288f453eb01b5c168e5921725d4f4d4d61bb505c663"
+    },
+    {
+      "name": "mushaf_28.tar.xz",
+      "size": 1645720,
+      "unpacked": 5412832,
+      "sha256": "3974cc0a8be11f4d27bf9edc6425ea17afdfc19f831a1cb0b1c65be919fe5103"
+    },
+    {
+      "name": "mushaf_29.tar.xz",
+      "size": 1654180,
+      "unpacked": 6227380,
+      "sha256": "0e1ead51e95a773a87886dd590c6136941e5e820b183cbbbe97c60a92332d683"
+    },
+    {
+      "name": "mushaf_30.tar.xz",
+      "size": 1503020,
+      "unpacked": 6065540,
+      "sha256": "61033271cdf1b51e4123a7d9bc94c793804a828a23f3d8f1e4659d121ec88e08"
+    },
+    {
+      "name": "tafsir_muyassar.tar.xz",
+      "size": 388832,
+      "unpacked": 1920345,
+      "sha256": "4f79ffbe061c4a525ca45ae30d221da3ebe5ba8b67d50b6334aab0bc4d3ccb44"
+    },
+    {
+      "name": "tafsir_saadi.tar.xz",
+      "size": 1079948,
+      "unpacked": 5760182,
+      "sha256": "5417cd2d659ec1f4f472ef8eb1431b60f5cdf13a165d56c4a287ce5fa87761d5"
+    },
+    {
+      "name": "tafsir_ibn_kathir.tar.xz",
+      "size": 2175304,
+      "unpacked": 14620869,
+      "sha256": "e281075961f30e11ad484d18f2e711adf47cfa70a4720826cf8d992bee16175b"
+    },
+    {
+      "name": "tafsir_baghawi.tar.xz",
+      "size": 1357528,
+      "unpacked": 7640677,
+      "sha256": "b8865257bd6c8f8aa0d1c1600a9ac352f735dcdb0ac7ab8199922e79abb55763"
+    },
+    {
+      "name": "tafsir_qurtubi.tar.xz",
+      "size": 3382508,
+      "unpacked": 19670419,
+      "sha256": "a4cf134ecbb60731890be9e40dabccae2bec88b89764509774784e004ef46801"
+    },
+    {
+      "name": "tafsir_tabari.tar.xz",
+      "size": 5111328,
+      "unpacked": 34880087,
+      "sha256": "5bce4368f4c9ae356c9ee20c5df4fde531f946b9fe18bc9d6a144f59da052831"
+    },
+    {
+      "name": "tafsir_jalalayn.tar.xz",
+      "size": 434436,
+      "unpacked": 2758681,
+      "sha256": "511bb08d70fd6deae35466ec7673a2ebc4d2b9e1445a80a2cb33bd1d9bdfdccb"
+    },
+    {
+      "name": "tafsir_wasit.tar.xz",
+      "size": 2893772,
+      "unpacked": 17393684,
+      "sha256": "90bba6e60cb76e9b2be5ec1ccc3a6be88ec7c7ce4ed19f3409f35a61baec9e0f"
+    }
+  ]
+}
